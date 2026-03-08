@@ -11,7 +11,7 @@ import SwiftUI
 struct Album_CuratorApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AlbumCuratorMenu()
         }
     }
 }
